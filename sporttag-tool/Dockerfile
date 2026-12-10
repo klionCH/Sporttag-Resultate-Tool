@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:24.23.0-alpine3.24 AS base
+FROM node:24.24.0-alpine3.24 AS base
 WORKDIR /app
 
 # Apply the Alpine security fixes to both the build and runtime stages.
